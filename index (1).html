@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<title>فاطمة أحمد فتحي أحمد بدر</title>
+<meta name="claude:search" content="كتاب تفاعلي لطلبة المدارس الثانوية الفنية الصناعية قسم كهرباء. يشرح التيار والجهد والمقاومة وقانون أوم والتوالي والتوازي بأنيميشن وصوت واختبار قصير. شكله مثل درس تعليمي تفاعلي.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<style>
+:root{--bg:#f6f8fb;--card:#fff;--tx:#14202e;--mu:#5b6b7d;--ac:#0b6bcb;--ok:#16794c;--bad:#b3261e;--wire:#44566b;--el:#0b6bcb;--bd:#d9e0e8;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0f1720;--card:#18222e;--tx:#e8eef5;--mu:#9fb0c2;--ac:#5aa8ff;--ok:#4cc58a;--bad:#ff8a80;--wire:#8fa3b8;--el:#5aa8ff;--bd:#2b3a4a}}
+:root[data-theme="dark"]{--bg:#0f1720;--card:#18222e;--tx:#e8eef5;--mu:#9fb0c2;--ac:#5aa8ff;--ok:#4cc58a;--bad:#ff8a80;--wire:#8fa3b8;--el:#5aa8ff;--bd:#2b3a4a}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--tx);font-family:Tahoma,"Segoe UI",Arial,sans-serif;line-height:1.8}
+header{padding:16px;text-align:center}
+h1{margin:0;font-size:1.4rem}header p{margin:4px 0 0;color:var(--mu);font-size:.9rem}
+nav{display:flex;gap:6px;overflow-x:auto;padding:8px 12px}
+nav button{flex:1;white-space:nowrap;border:1px solid var(--bd);background:var(--card);color:var(--tx);padding:8px 12px;border-radius:20px;font:inherit;font-size:.9rem;cursor:pointer}
+nav button.on{background:var(--ac);color:#fff;border-color:var(--ac)}
+nav button.done::after{content:" ✓"}
+main{max-width:640px;margin:0 auto;padding:8px 14px 40px}
+section{display:none;background:var(--card);border:1px solid var(--bd);border-radius:14px;padding:16px}
+section.on{display:block}
+h2{margin:0 0 6px;font-size:1.2rem}
+canvas{width:100%;max-width:100%;background:transparent;border:1px solid var(--bd);border-radius:10px;margin:8px 0}
+.btn{border:0;background:var(--ac);color:#fff;border-radius:10px;padding:8px 14px;font:inherit;cursor:pointer}
+.btn.alt{background:transparent;color:var(--ac);border:1px solid var(--ac)}
+.row{display:flex;align-items:center;gap:10px;margin:6px 0}.row label{min-width:110px}.row input[type=range]{flex:1}
+.res{background:var(--bg);border-radius:10px;padding:10px;text-align:center;font-weight:bold;direction:ltr}
+.q{margin:14px 0;padding-top:10px;border-top:1px solid var(--bd)}
+.q button{display:block;width:100%;text-align:right;margin:6px 0;padding:9px;border:1px solid var(--bd);background:var(--bg);color:var(--tx);border-radius:10px;font:inherit;cursor:pointer}
+.q button.r{border-color:var(--ok);color:var(--ok)}.q button.w{border-color:var(--bad);color:var(--bad)}
+.tip{color:var(--mu);font-size:.9rem}
+select{font:inherit;padding:6px;border-radius:8px;background:var(--bg);color:var(--tx);border:1px solid var(--bd)}.rz{display:flex;height:34px;width:200px;margin:10px auto;border-radius:17px;background:#d8b98a;overflow:hidden;gap:14px;padding:0 40px}.rz i{width:12px;display:block}.chk{display:block;margin:6px 0}
+</style>
+</head>
+<body>
+<header><h1>⚡ الدوائر الكهربية</h1><p>كتاب تفاعلي – الثانوية الصناعية – قسم الكهرباء</p>
+<button class="btn alt" id="th" style="margin-top:8px">🌓 الوضع</button></header>
+<nav id="nav"></nav>
+<main>
+<section id="s0">
+<h2>١) التيار والجهد والمقاومة</h2>
+<button class="btn" data-say="s0">🔊 استمع للشرح</button>
+<canvas id="c0" width="320" height="190"></canvas>
+<div id="t0">
+<p><b>التيار (I):</b> هو سريان الإلكترونات في السلك، ووحدته الأمبير (A).</p>
+<p><b>الجهد (V):</b> هو القوة التي تدفع الإلكترونات، ووحدته الفولت (V).</p>
+<p><b>المقاومة (R):</b> هي ما يعارض مرور التيار، ووحدتها الأوم (Ω).</p>
+<p>الإلكترونات سالبة الشحنة وتتحرك من القطب السالب إلى الموجب، لكن الاتجاه الاصطلاحي للتيار يُرسم من الموجب إلى السالب.</p>
+<p>لا يمر تيار إلا في دائرة مغلقة، وتتكون من: مصدر (بطارية)، وحمل (لمبة أو مقاومة)، وموصلات (أسلاك)، ومفتاح للتحكم.</p>
+<p>1 أمبير = مرور كولوم واحد كل ثانية. الجهد في المنازل 220 فولت، وفي بطارية السيارة 12 فولت.</p>
+<p>المضاعفات: 1 كيلو أوم (kΩ) = 1000 أوم، و1 ميللي أمبير (mA) = 0.001 أمبير.</p>
+</div>
+<p class="tip">لاحظ حركة الإلكترونات (النقط الزرقاء) داخل الدائرة، واللمبة مضاءة لأن التيار يمر.</p>
+</section>
+
+<section id="s1">
+<h2>٢) قانون أوم</h2>
+<button class="btn" data-say="s1">🔊 استمع للشرح</button>
+<div id="t1"><p>قانون أوم: التيار يساوي الجهد مقسومًا على المقاومة. أي I = V ÷ R. كل ما زاد الجهد زاد التيار، وكل ما زادت المقاومة قل التيار.</p>
+<p>الصيغ الثلاث: V = I × R ، و R = V ÷ I ، و I = V ÷ R. وتذكّرها بمثلث أوم: V في الأعلى، وI وR في الأسفل.</p>
+<p>مثال 1: جهد 24 فولت ومقاومة 8 أوم، فالتيار = 24 ÷ 8 = 3 أمبير.</p>
+<p>مثال 2: تيار 0.5 أمبير ومقاومة 100 أوم، فالجهد = 0.5 × 100 = 50 فولت.</p>
+<p>ملاحظة: القانون ينطبق بدقة على المقاومات الثابتة. وترتفع مقاومة المعادن غالبًا مع ارتفاع درجة الحرارة.</p></div>
+<canvas id="c1" width="320" height="190"></canvas>
+<div class="row"><label>الجهد V: <b id="vv">6</b></label><input type="range" id="V" min="1" max="12" value="6"></div>
+<div class="row"><label>المقاومة R: <b id="rv">6</b></label><input type="range" id="R" min="1" max="20" value="6"></div>
+<div class="res" id="o1"></div>
+<p class="tip">حرّك المنزلقين وراقب سرعة الإلكترونات وسطوع اللمبة.</p>
+</section>
+
+<section id="s2">
+<h2>٣) التوالي والتوازي</h2>
+<button class="btn" data-say="s2">🔊 استمع للشرح</button>
+<div id="t2"><p><b>التوالي:</b> مسار واحد للتيار، والمقاومة الكلية = R1 + R2.</p>
+<p><b>التوازي:</b> أكثر من مسار، والجهد ثابت على كل فرع، والمقاومة الكلية أقل من أصغر مقاومة.</p>
+<p>ثلاث مقاومات توالي: Rt = R1 + R2 + R3. وفي التوازي: 1/Rt = 1/R1 + 1/R2 + 1/R3.</p>
+<p>لمقاومتين فقط في التوازي: Rt = (R1 × R2) ÷ (R1 + R2). مثال: 6 و3 أوم، فالمجموع = 18 ÷ 9 = 2 أوم.</p>
+<p>في التوالي: التيار واحد والجهد يتوزع. وفي التوازي: الجهد واحد والتيار يتوزع.</p>
+<p>تطبيق: أجهزة البيت موصلة على التوازي، فلو أطفأت جهازًا لا تتأثر الباقية. أما سلاسل الإضاءة القديمة على التوالي، فلو احترقت لمبة تنطفئ كلها.</p></div>
+<div class="row"><button class="btn" id="m0">توالي</button><button class="btn alt" id="m1">توازي</button><span class="tip">الجهد 12 فولت</span></div>
+<canvas id="c2" width="320" height="240"></canvas>
+<div class="row"><label>R1: <b id="r1v">4</b></label><input type="range" id="R1" min="1" max="20" value="4"></div>
+<div class="row"><label>R2: <b id="r2v">6</b></label><input type="range" id="R2" min="1" max="20" value="6"></div>
+<div class="res" id="o2"></div>
+</section>
+
+<section id="s4"><h2>٤) القدرة والطاقة الكهربية</h2>
+<button class="btn" data-say="s4">🔊 استمع للشرح</button>
+<div id="t4"><p>القدرة (P) هي معدل استهلاك الطاقة الكهربية، ووحدتها الوات (W). القانون: P = V × I. وبالتعويض من قانون أوم: P = I² × R = V² ÷ R.</p>
+<p>الطاقة (E) = القدرة × الزمن. وتحاسبك شركة الكهرباء بالكيلووات ساعة (kWh)، أي 1000 وات لمدة ساعة.</p>
+<p>مثال: سخان 2000 وات يعمل ساعتين يستهلك 4 kWh، ويسحب على 220 فولت تيارًا ≈ 9.1 أمبير. لذلك يجب اختيار مقطع السلك وقاطع الدائرة بما يناسب هذا التيار.</p>
+<p>تتحول الطاقة في المقاومة إلى حرارة (تأثير جول)، وهذا مفيد في السخانات والمكاوي، لكنه يسبب فقدًا وسخونة في الأسلاك الرفيعة.</p></div>
+<div class="row"><label>القدرة: <b id="pwv">1000</b> W</label><input type="range" id="pw" min="10" max="3000" step="10" value="1000"></div>
+<div class="row"><label>الزمن: <b id="hrv">2</b> ساعة</label><input type="range" id="hr" min="1" max="24" value="2"></div>
+<div class="res" id="o4"></div></section>
+
+<section id="s5"><h2>٥) قوانين كيرشوف</h2>
+<button class="btn" data-say="s5">🔊 استمع للشرح</button>
+<div id="t5"><p><b>قانون التيار (KCL):</b> مجموع التيارات الداخلة إلى نقطة تفرع يساوي مجموع التيارات الخارجة منها.</p>
+<p><b>قانون الجهد (KVL):</b> في أي مسار مغلق، جهد المصدر يساوي مجموع هبوط الجهد على المقاومات.</p>
+<p>مثال: مصدر 12 فولت ومقاومتان 4 و8 أوم على التوالي. التيار = 12 ÷ 12 = 1 أمبير، وهبوط الجهد 4 فولت و8 فولت، ومجموعهما 12 فولت.</p>
+<p>نستخدم هذين القانونين لحل الدوائر المعقدة التي لا يكفيها التوالي والتوازي وحدهما.</p></div>
+<div class="row"><label>I1: <b id="k1v">2</b> A</label><input type="range" id="k1" min="0" max="10" value="2"></div>
+<div class="row"><label>I2: <b id="k2v">3</b> A</label><input type="range" id="k2" min="0" max="10" value="3"></div>
+<div class="res" id="o5"></div><p class="tip">التيار I1 وI2 يدخلان نقطة التفرع، والتيار الخارج I3 هو مجموعهما.</p></section>
+
+<section id="s6"><h2>٦) التيار المتردد</h2>
+<button class="btn" data-say="s6">🔊 استمع للشرح</button>
+<div id="t6"><p>التيار المتردد (AC) يغيّر اتجاهه وقيمته بشكل دوري على هيئة موجة جيبية. أما التيار المستمر (DC) فاتجاهه ثابت، كما في البطاريات.</p>
+<p>التردد (f) هو عدد الدورات في الثانية، ووحدته الهرتز. وزمن الدورة T = 1 ÷ f. تردد الكهرباء في مصر 50 هرتز.</p>
+<p>القيمة العظمى Vm هي أعلى قيمة للموجة، والقيمة الفعالة Vrms = Vm ÷ √2 ≈ 0.707 × Vm. وجهد 220 فولت هو القيمة الفعالة، وقيمته العظمى ≈ 311 فولت.</p>
+<p>يُفضَّل AC في نقل الطاقة لأنه يسهل رفع الجهد وخفضه بالمحولات.</p></div>
+<canvas id="c6" width="320" height="190"></canvas>
+<div class="row"><label>التردد: <b id="fv">50</b> Hz</label><input type="range" id="f" min="25" max="100" value="50"></div>
+<div class="row"><label>Vm: <b id="vmv">311</b> V</label><input type="range" id="vm" min="10" max="325" value="311"></div>
+<div class="res" id="o6"></div></section>
+
+<section id="s7"><h2>٧) كود ألوان المقاومات</h2>
+<button class="btn" data-say="s7">🔊 استمع للشرح</button>
+<div id="t7"><p>المقاومات الصغيرة تُكتب قيمتها بأشرطة ملونة. الشريط الأول والثاني هما رقمان، والثالث هو عدد الأصفار (المضاعف)، والرابع هو نسبة السماحية.</p>
+<p>الأرقام: أسود 0، بني 1، أحمر 2، برتقالي 3، أصفر 4، أخضر 5، أزرق 6، بنفسجي 7، رمادي 8، أبيض 9.</p>
+<p>مثال: بني، أسود، أحمر = 1 و0 ثم صفرين، أي 1000 أوم = 1 كيلو أوم. والذهبي في الشريط الرابع يعني سماحية ± 5%.</p></div>
+<div class="rz" id="rzv"></div>
+<div class="row"><select id="cb1"></select><select id="cb2"></select><select id="cb3"></select></div>
+<div class="res" id="o7"></div></section>
+
+<section id="s8"><h2>٨) القياس والسلامة الكهربية</h2>
+<button class="btn" data-say="s8">🔊 استمع للشرح</button>
+<div id="t8"><p>الأفوميتر جهاز يقيس الجهد والتيار والمقاومة. الفولتميتر يُوصَّل على التوازي مع العنصر، والأمبيرميتر يُوصَّل على التوالي مع الحمل، والأوميتر يُستخدم والدائرة مفصولة عن الكهرباء.</p>
+<p>خطر الكهرباء يعتمد على شدة التيار المار بالجسم، وقد يكون تيار نحو 30 ميللي أمبير خطرًا على الحياة.</p>
+<p>وسائل الحماية: القاطع الحراري المغناطيسي للحمل الزائد والقصر، والقاطع التفاضلي (ELCB) لتسرب التيار، والتأريض لتوصيل الأجسام المعدنية بالأرض.</p>
+<p>قواعد أساسية: افصل الكهرباء قبل أي عمل، وتأكد بالجهاز أن الدائرة ميتة، واستخدم عدة معزولة، ولا تلمس الأسلاك بيد مبتلة.</p></div>
+<b>قائمة تحقق قبل الصيانة:</b>
+<label class="chk"><input type="checkbox" onchange="beep(700,.08)"> فصلت القاطع الرئيسي</label>
+<label class="chk"><input type="checkbox" onchange="beep(700,.08)"> تأكدت بالفولتميتر من عدم وجود جهد</label>
+<label class="chk"><input type="checkbox" onchange="beep(700,.08)"> استخدمت عدة معزولة وحذاءً عازلًا</label>
+<label class="chk"><input type="checkbox" onchange="beep(700,.08)"> علّقت لافتة «ممنوع التشغيل»</label></section>
+
+<section id="s3">
+<h2>٤) اختبر نفسك</h2>
+<div id="quiz"></div>
+<div class="res" id="score">النتيجة: 0 / 8</div>
+</section>
+</main>
+<script>
+var names=["المفاهيم","قانون أوم","توالي وتوازي","القدرة","كيرشوف","تيار متردد","ألوان المقاومات","القياس والسلامة","اختبار"],cur=0,seen={0:1},mode=0;
+var nav=document.getElementById("nav");
+names.forEach(function(n,i){var b=document.createElement("button");b.textContent=n;b.onclick=function(){go(i)};nav.appendChild(b)});
+function go(i){cur=i;seen[i]=1;speechSynthesis&&speechSynthesis.cancel();
+ [].forEach.call(document.querySelectorAll("section"),function(s,k){s.classList.toggle("on",k==i)});
+ [].forEach.call(nav.children,function(b,k){b.classList.toggle("on",k==i);b.classList.toggle("done",!!seen[k]&&k!=i)})}
+var AC;function beep(f,d){try{AC=AC||new (window.AudioContext||window.webkitAudioContext)();var o=AC.createOscillator(),g=AC.createGain();o.frequency.value=f;g.gain.value=.15;o.connect(g);g.connect(AC.destination);o.start();o.stop(AC.currentTime+d)}catch(e){}}
+function say(id){try{speechSynthesis.cancel();var u=new SpeechSynthesisUtterance(document.getElementById("t"+id.slice(1)).innerText);u.lang="ar-EG";u.rate=.9;speechSynthesis.speak(u)}catch(e){}}
+[].forEach.call(document.querySelectorAll("[data-say]"),function(b){b.onclick=function(){beep(660,.1);say(b.dataset.say)}});
+document.getElementById("th").onclick=function(){var d=document.documentElement,dark=getComputedStyle(d).getPropertyValue("--bg").trim()=="#0f1720";d.setAttribute("data-theme",dark?"light":"dark")};
+function cv(n){return getComputedStyle(document.documentElement).getPropertyValue(n)}
+function loop(c,x,y,w,h,I,ph,lab){
+ c.strokeStyle=cv("--wire");c.lineWidth=3;c.strokeRect(x,y,w,h);
+ c.clearRect(x+w/2-32,y-4,64,8);c.beginPath();c.moveTo(x+w/2-32,y);
+ for(var k=0;k<8;k++)c.lineTo(x+w/2-32+k*8+4,y+(k%2?7:-7));c.lineTo(x+w/2+32,y);c.stroke();
+ c.clearRect(x-8,y+h/2-12,16,24);c.beginPath();c.moveTo(x-9,y+h/2-4);c.lineTo(x+9,y+h/2-4);c.moveTo(x-5,y+h/2+4);c.lineTo(x+5,y+h/2+4);c.stroke();
+ var b=Math.min(1,I/1.5);c.beginPath();c.arc(x+w,y+h/2,12,0,7);c.fillStyle="rgba(255,196,0,"+(.1+.9*b)+")";c.fill();c.stroke();
+ c.fillStyle=cv("--el");var L=2*(w+h);
+ for(var i=0;i<14;i++){var d=((i/14+ph)%1)*L,px,py;
+  if(d<w){px=x+d;py=y}else if(d<w+h){px=x+w;py=y+d-w}else if(d<2*w+h){px=x+w-(d-w-h);py=y+h}else{px=x;py=y+h-(d-2*w-h)}
+  c.beginPath();c.arc(px,py,3.5,0,7);c.fill()}
+ c.fillStyle=cv("--tx");c.font="13px Tahoma";c.textAlign="center";c.fillText(lab,x+w/2,y+h/2+4)}
+var ph=[0,0,0,0,0],cs=[0,1,2].map(function(i){return document.getElementById("c"+i).getContext("2d")});
+function val(id){return +document.getElementById(id).value}
+function state(){
+ var V=val("V"),R=val("R"),I=V/R;
+ document.getElementById("vv").textContent=V;document.getElementById("rv").textContent=R;
+ document.getElementById("o1").textContent="I = V / R = "+V+" / "+R+" = "+I.toFixed(2)+" A";
+ var r1=val("R1"),r2=val("R2");document.getElementById("r1v").textContent=r1;document.getElementById("r2v").textContent=r2;
+ var o2=document.getElementById("o2");
+ if(!mode){var Rt=r1+r2;o2.textContent="Rt = "+r1+" + "+r2+" = "+Rt+" Ω  |  I = "+(12/Rt).toFixed(2)+" A"}
+ else{var Rp=r1*r2/(r1+r2);o2.textContent="Rt = "+Rp.toFixed(2)+" Ω  |  I1 = "+(12/r1).toFixed(2)+" A , I2 = "+(12/r2).toFixed(2)+" A"}
+ return {I:I,r1:r1,r2:r2}}
+function state2(){
+ var p=val("pw"),h=val("hr");document.getElementById("pwv").textContent=p;document.getElementById("hrv").textContent=h;
+ document.getElementById("o4").textContent="E = "+(p*h/1000).toFixed(2)+" kWh | I(220V) = "+(p/220).toFixed(2)+" A";
+ var a=val("k1"),b=val("k2");document.getElementById("k1v").textContent=a;document.getElementById("k2v").textContent=b;
+ document.getElementById("o5").textContent="I3 = I1 + I2 = "+a+" + "+b+" = "+(a+b)+" A";
+ var f=val("f"),m=val("vm");document.getElementById("fv").textContent=f;document.getElementById("vmv").textContent=m;
+ document.getElementById("o6").textContent="T = "+(1000/f).toFixed(1)+" ms | Vrms = "+(m/Math.SQRT2).toFixed(1)+" V"}
+var acp=0;
+function drawAC(dt){var c=document.getElementById("c6").getContext("2d"),W=320,H=190,cy=H/2,A=(H/2-15)*val("vm")/325,n=val("f")/25;acp+=dt*3;
+ c.clearRect(0,0,W,H);c.strokeStyle=cv("--bd");c.lineWidth=1;c.beginPath();c.moveTo(0,cy);c.lineTo(W,cy);c.stroke();
+ c.strokeStyle=cv("--el");c.lineWidth=2.5;c.beginPath();
+ for(var x=0;x<=W;x+=2){var y=cy-A*Math.sin(2*Math.PI*n*x/W-acp);x?c.lineTo(x,y):c.moveTo(x,y)}c.stroke()}
+var CN=["أسود","بني","أحمر","برتقالي","أصفر","أخضر","أزرق","بنفسجي","رمادي","أبيض"],CH=["#000","#8b4513","#e02020","#ff8c00","#f2d600","#1e9e3a","#1f5fd0","#8a2be2","#888","#fff"];
+function rz(){var a=val("cb1"),b=val("cb2"),m=val("cb3"),v=(a*10+b)*Math.pow(10,m),t=v>=1e6?(v/1e6)+" MΩ":v>=1e3?(v/1e3)+" kΩ":v+" Ω";
+ document.getElementById("rzv").innerHTML=[CH[a],CH[b],CH[m],"#d4af37"].map(function(c){return "<i style='background:"+c+"'></i>"}).join("");
+ document.getElementById("o7").textContent="R = "+t+" ± 5%"}
+["cb1","cb2","cb3"].forEach(function(id,i){var s=document.getElementById(id);CN.forEach(function(n,k){var o=document.createElement("option");o.value=k;o.textContent=n;s.appendChild(o)});s.value=[1,0,2][i];s.onchange=function(){rz();beep(600,.05)}});rz();
+var last=0;
+function frame(t){var dt=Math.min(.05,(t-last)/1000);last=t;var s=state(),c;state2();
+ if(cur==0){c=cs[0];c.clearRect(0,0,320,190);ph[0]+=dt*.12;loop(c,50,30,220,130,1,ph[0],"6V / 6Ω")}
+ if(cur==1){c=cs[1];c.clearRect(0,0,320,190);ph[1]+=dt*.05*s.I*1.5;loop(c,50,30,220,130,s.I,ph[1],s.I.toFixed(2)+" A")}
+ if(cur==2){c=cs[2];c.clearRect(0,0,320,240);
+  if(!mode){var I=12/(s.r1+s.r2);ph[2]+=dt*.05*I*1.5;loop(c,50,50,220,140,I,ph[2],"R1 + R2")}
+  else{var a=12/s.r1,b=12/s.r2;ph[2]+=dt*.05*a*1.5;ph[3]+=dt*.05*b*1.5;loop(c,50,12,220,90,a,ph[2],"R1");loop(c,50,138,220,90,b,ph[3],"R2")}}
+ if(cur==5)drawAC(dt);
+ requestAnimationFrame(frame)}
+document.getElementById("m0").onclick=function(){mode=0;this.className="btn";document.getElementById("m1").className="btn alt";beep(520,.08)};
+document.getElementById("m1").onclick=function(){mode=1;this.className="btn";document.getElementById("m0").className="btn alt";beep(520,.08)};
+var Q=[["وحدة قياس المقاومة هي؟",["الأوم","الفولت","الأمبير"],0],
+["مقاومة 10Ω وجهد 20V، فكم يكون التيار؟",["0.5 A","2 A","200 A"],1],
+["مقاومتان 4Ω و 6Ω على التوالي، المقاومة الكلية؟",["2.4 Ω","24 Ω","10 Ω"],2],
+["مقاومتان 6Ω و 6Ω على التوازي، المقاومة الكلية؟",["12 Ω","3 Ω","6 Ω"],1],
+["القدرة بالوات تساوي؟",["V × I","V ÷ I","I ÷ R"],0],
+["يُوصَّل الأمبيرميتر لقياس التيار على؟",["التوازي","التوالي","لا يهم"],1],
+["أشرطة مقاومة: بني، أسود، أحمر. قيمتها؟",["100 Ω","1 kΩ","10 kΩ"],1],
+["القيمة الفعالة لجهد قيمته العظمى 311 فولت تقريبًا؟",["311 V","220 V","440 V"],1]],sc=0,ans={};
+var qz=document.getElementById("quiz");
+Q.forEach(function(q,i){var d=document.createElement("div");d.className="q";d.innerHTML="<b>"+(i+1)+") "+q[0]+"</b>";
+ q[1].forEach(function(o,j){var b=document.createElement("button");b.textContent=o;b.onclick=function(){if(ans[i]!=null)return;ans[i]=1;
+  if(j==q[2]){b.className="r";sc++;beep(880,.2)}else{b.className="w";d.children[q[2]+1].className="r";beep(220,.3)}
+  document.getElementById("score").textContent="النتيجة: "+sc+" / "+Q.length+(Object.keys(ans).length==Q.length?(sc==Q.length?" 🎉 ممتاز":" – راجع الدروس وحاول تاني"):"")};d.appendChild(b)});qz.appendChild(d)});
+go(0);requestAnimationFrame(frame);
+</script>
+</body>
+</html>
